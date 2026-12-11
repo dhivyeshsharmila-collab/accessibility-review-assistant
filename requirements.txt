@@ -1,0 +1,5 @@
+streamlit>=1.35
+beautifulsoup4>=4.12
+pydantic>=2.5
+pytest>=8.0
+python-pptx>=1.0   # only needed to rebuild the presentation (presentation/build_presentation.py)
