@@ -137,3 +137,4 @@ Not claimed: the app is **not** "completely secure". A real model could still be
 ## Documentation
 
 `docs/implementation_notes.md` (full write-up) · `docs/architecture.md` · `docs/limitations.md` · `presentation/accessibility_review_assistant.pptx`
+# accessibility-review-assistant
